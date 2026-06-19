@@ -1,0 +1,8 @@
+name: 'inkaptur_cdc_demo'
+version: '1.0.0'
+config-version: 2
+profile: 'inkaptur'
+model-paths: ["models"]
+models:
+  inkaptur_cdc_demo:
+    +materialized: table
